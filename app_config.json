@@ -1,0 +1,7 @@
+{
+  "search_provider": "exa",
+  "llm_provider": "openai",
+  "api_keys": {
+    "exa": "3a39d70d-ccc6-44f0-9c3b-d112c56593d4"
+  }
+}

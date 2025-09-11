@@ -1,0 +1,17 @@
+{
+  "name": "EMA RSI Strategy",
+  "description": "This strategy uses an EMA and RSI. We enter on a 4-hour timeframe when the RSI is oversold.",
+  "indicators": [
+    "EMA",
+    "RSI"
+  ],
+  "timeframes": [
+    "4-hour"
+  ],
+  "entry_rules": [],
+  "exit_rules": [],
+  "risk_management": [],
+  "parameters": {
+    "a": "4"
+  }
+}
